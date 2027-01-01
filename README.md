@@ -12,7 +12,7 @@ Whether it is building real-time Node.js backends, crafting React front ends, or
 
 <p align="center">
   <a href="https://alitarek.vercel.app/">🌐 My Portfolio</a> •
-  <a href="https://drive.google.com/file/d/1cCrNpW4gWkWhhfZL9OTg4MtuErjee-Xm/view?usp=sharing">📄 My Resume</a>
+  <a href="https://drive.google.com/file/d/1HZS5fDdzoTulGBL_n6Vv2TVz_-ch3HJC/view?usp=sharing">📄 My Resume</a>
 </p>
 
 ---
