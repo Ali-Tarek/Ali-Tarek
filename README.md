@@ -20,13 +20,13 @@ Whether it is building real-time Node.js backends, crafting React front ends, or
 <h2 align="center">⚡ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react&perline=5" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,nextjs,tailwind,html,css,cpp&perline=5" alt="Tech stack" />
 </p>
 
 <h2 align="center">🗄️ Databases & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github&perline=5" alt="Databases and tools" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,prisma,git,github,githubactions,docker,vitest,figma&perline=5" alt="Databases and tools" />
 </p>
 
 ---
